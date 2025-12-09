@@ -1,0 +1,11 @@
+# Node modules
+node_modules/
+
+# Generated PDF files
+invoices/*.pdf
+
+# Logs (if any)
+*.log
+
+# OS-specific files (Mac)
+.DS_Store
